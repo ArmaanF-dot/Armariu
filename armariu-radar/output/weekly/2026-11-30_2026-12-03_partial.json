@@ -1,16 +1,16 @@
 {
   "start": "2026-11-30",
-  "end": "2026-12-02",
+  "end": "2026-12-03",
   "partial": true,
   "coverage": "full",
   "coverage_note": "",
   "counts": {
     "A": 0,
-    "B": 4,
-    "C": 68,
-    "D": 13,
-    "E": 48
+    "B": 55,
+    "C": 470,
+    "D": 125,
+    "E": 310
   },
-  "total": 133,
-  "satisfactions": 92
+  "total": 960,
+  "satisfactions": 125
 }

@@ -6,11 +6,11 @@
   "coverage_note": "The stream position expired around 2026-11-27 (the radar was offline too long), so some filings in this window were missed.",
   "counts": {
     "A": 4,
-    "B": 184,
-    "C": 1075,
-    "D": 329,
-    "E": 900
+    "B": 191,
+    "C": 1170,
+    "D": 357,
+    "E": 970
   },
-  "total": 2492,
-  "satisfactions": 25
+  "total": 2692,
+  "satisfactions": 26
 }
