@@ -5,12 +5,12 @@
   "coverage": "full",
   "coverage_note": "",
   "counts": {
-    "A": 3,
-    "B": 156,
-    "C": 935,
-    "D": 259,
-    "E": 623
+    "A": 4,
+    "B": 215,
+    "C": 1331,
+    "D": 356,
+    "E": 844
   },
-  "total": 1976,
-  "satisfactions": 150
+  "total": 2750,
+  "satisfactions": 162
 }
